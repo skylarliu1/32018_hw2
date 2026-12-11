@@ -1,0 +1,12 @@
+# Data (AG News download + copied scraped articles)
+archive/
+data/
+
+# OS / editor / Python clutter
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+
+# Scratch folder to be deleted
+_to_delete/
